@@ -1,0 +1,40 @@
+# build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# preprocessor / assembly intermediates
+*.i
+*.s
+!keep/*.s
+
+# executables (no extension on Linux) — list explicitly per project
+**/build/
+**/bin/
+
+# editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# coredumps & profiling
+core
+core.*
+vgcore.*
+gmon.out
+callgrind.out.*
+massif.out.*
+*.gcda
+*.gcno
+*.gcov
+
+# test outputs
+test-results/
+*.log
